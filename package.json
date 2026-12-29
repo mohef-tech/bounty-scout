@@ -1,0 +1,1 @@
+{"description":"Personal agent that scouts paid open-source bounty issues and queues draft proposals for human approval. It never submits anything itself.","engines":{"node":">=18"},"name":"bounty-scout","private":true,"scripts":{"scout":"node scout.js","start":"node server.js","test":"node --test"},"type":"module","version":"0.1.0"}

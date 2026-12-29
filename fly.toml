@@ -1,0 +1,20 @@
+app = "bounty-scout-hendra"
+primary_region = "sin"
+
+[build]
+  image = "node:22-alpine"
+
+[env]
+  PORT = "8080"
+  DATA_DIR = "/data"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"
